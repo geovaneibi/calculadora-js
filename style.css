@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #252524, #121212);
+}
+
+header {
+    position: fixed;
+    top: 130px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(255, 149, 0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+header:hover {
+    background-color: rgb(255, 170, 40);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.calculadora {
+    width: 290px;
+    height: 590px;
+    background-color: black;
+    border-radius: 30px;
+    padding: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.display-container {
+    height: 33%;
+}
+
+.keys-container {
+    height: 56%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px 6px;
+}
+
+.key {
+    font-size: 1.2rem;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    height: auto;
+    width: 100%;
+    cursor: pointer;
+    background-color: rgb(66, 66, 66);
+    color: white;
+    
+    border: none;
+    font-weight: bold;
+    transition:
+        background-color 0.25s ease,
+        transform 0.15s ease-in-out,
+        box-shadow 0.25s ease;
+}
+
+.key:active {
+    background-color: rgb(148, 148, 148);
+    transform: scale(0.92);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+.key-action-top {
+    background-color: rgb(187, 187, 187);
+    color: black;
+}
+
+.key-action-right {
+    background-color: rgb(255, 149, 0);
+}
+
+.key-action-right:active {
+    background-color: rgb(236, 180, 95);
+    transform: scale(0.92);
+    box-shadow: 0 0 15px rgb(234, 167, 72);
+}
+
+.key.key-num.zero {
+    grid-column: span 2;
+    aspect-ratio: auto;
+    border-radius: 40px;
+}
+
+.display-container {
+    color: white;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    font-size: 4rem;
+}
+
+.display {
+    margin: 0 10px 0 10px;
+}
+.credit{
+    position: fixed;
+    top: 850px;
+    color: rgb(255, 149, 0);
+}
